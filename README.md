@@ -119,7 +119,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Pagar Me Agentic Access](https://apis.io/agentic-access/pagar-me/pagar-me-agentic-access/)
+- [Pagar.me Agentic Access](https://apis.io/agentic-access/pagar-me/pagar-me-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -133,6 +133,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Pagar Me Context](https://apis.io/jsonld/pagar-me/pagar-me-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pagar.me Disputas Api Certification Overlay](https://apis.io/overlays/pagar-me/pagar-me-disputas-api-certification-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -143,20 +149,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Pagar Me Authentication](https://apis.io/security/pagar-me/pagar-me-authentication/)
-- [Pagar Me Domain Security](https://apis.io/security/pagar-me/pagar-me-domain-security/)
+- [Pagar.me Authentication](https://apis.io/security/pagar-me/pagar-me-authentication/)
+- [Pagar.me Domain Security](https://apis.io/security/pagar-me/pagar-me-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Pagar Me Plans Pricing](https://apis.io/plans/pagar-me/pagar-me-plans-pricing/)
+- [Pagar.me Plans Pricing](https://apis.io/plans/pagar-me/pagar-me-plans-pricing/)
+- [Pagar.me Price Estimates](https://apis.io/plans/pagar-me/pagar-me-price-estimates/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Pagar.me Rate Limits](https://apis.io/rate-limits/pagar-me/pagar-me-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Pagar Me Finops](https://apis.io/finops/pagar-me/pagar-me-finops/)
+- [Pagar.me Finops](https://apis.io/finops/pagar-me/pagar-me-finops/)
 
 ## Where to find this API
 
@@ -169,23 +182,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.pagar.me/ofertas)
 - [Support](https://pagarme.helpjuice.com/)
 - [Blog](https://pagar.me/blog)
+- [Terms of service](https://www.pagar.me/documentos/termos-de-uso.pdf)
 - [GitHub](https://github.com/pagarme)
 - [Status](https://status.pagar.me/)
 
 ## API Evangelist rating
 
-**Kin Score 49.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 60.7 |
+| Contract quality | 74.2 |
 | Contract governance | 22.0 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 81.0 |
-| Access clarity | 31.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 33.3** — agent-ready
+**Agent readiness 35.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,7 +214,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -210,8 +224,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pagar-me/](https://apis.io/providers/pagar-me/).
 
