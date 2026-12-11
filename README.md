@@ -109,6 +109,12 @@ Everything profiled for Pagar.me is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Pagar Me Webhooks](https://apis.io/asyncapis/pagar-me/pagar-me-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
